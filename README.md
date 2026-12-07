@@ -1,1 +1,1 @@
-# icure-tos-documents
+# iCure Legal Hub
